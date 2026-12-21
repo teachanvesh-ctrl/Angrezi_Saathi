@@ -814,6 +814,234 @@ html[data-theme="dark"] #vRead .tbtn,html[data-theme="dark"] #vRead .tbtn small{
 .grid-sep{font-size:13.5px}
 html[data-theme="dark"] #vRead .tl-n,html[data-theme="dark"] .cdot{filter:brightness(1.45) saturate(.9)}
 
+/* ===== v6: GS/GK template sizing (final layer) ===== */
+body{font-size:13px;line-height:1.45}
+.pad{padding:6px 6px 14px}
+/* top header like GS */
+.topbar{margin:6px 6px 0;border-radius:9px;padding:9px 11px;padding-top:calc(9px + env(safe-area-inset-top,0px))}
+.topbar::before,.topbar::after{display:none !important}
+.topbar .brand{font-family:inherit;font-size:16px;font-weight:800;line-height:1.2}
+.topbar .brand small{display:block;font-size:10px;margin:3px 0 0;opacity:.85;color:#fff}
+.topbar .icon-btn{width:auto;height:auto;border-radius:20px;padding:3px 8px;font-size:12px;border:1px solid #ffffff66;background:transparent}
+/* buttons and cards in GS proportions */
+.card,.set-card{border-radius:8px;padding:8px 9px;margin-bottom:6px;box-shadow:none}
+.card h3,.set-card h3{font-family:inherit;font-size:12px;font-weight:800;margin:0 0 5px}
+.note2{font-size:10.5px;line-height:1.45;margin-top:5px}
+.ctabs,.ptabs{border-radius:7px;padding:3px;margin-bottom:6px}
+.ctabs button,.ptabs button{font-size:10.5px;padding:6px 7px;border-radius:5px}
+.spk{font-size:10.5px;padding:1px 7px}
+.primary-btn,.secondary-btn,.btn-s{font-size:12px}
+.primary-btn,.secondary-btn{padding:9px;border-radius:8px}
+
+/* ---------- HOME ---------- */
+.hm-hd{background:var(--brand);color:#fff;border-radius:9px;padding:9px 11px;display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:calc(env(safe-area-inset-top,0px))}
+.hm-hd h1{font-size:16px;line-height:1.2;margin:0;font-weight:800}
+.hm-hd p{font-size:10px;margin:3px 0 0;opacity:.88}
+.hm-hd p a{color:var(--gold);font-weight:700}
+.hm-r{display:flex;align-items:center;gap:7px;flex:none}
+.hm-r .ring2{transform:none;margin:0}
+.hm-r .ring2::before{inset:4px}
+.hm-r .ring2 b{font-size:10.5px}
+.mark{font:inherit;font-size:12px;border:1px solid #ffffff66;background:transparent;color:#fff;padding:3px 8px;border-radius:20px;cursor:pointer}
+.hm-wk{display:flex;gap:3px;margin:5px 0 0}
+.hm-wk span{flex:1;text-align:center;font-size:9px;font-weight:700;color:var(--slate);background:var(--card);border:1px solid var(--border);border-radius:5px;padding:2px 0}
+.hm-wk span.on{background:var(--green-bg);color:var(--green);border-color:#B9D8C7}
+.hm-wk span.td{outline:1.5px solid var(--gold);outline-offset:-1px}
+.hm-t{font-size:12px;font-weight:800;margin:9px 2px 5px;display:flex;justify-content:space-between;align-items:baseline;color:var(--ink)}
+.hm-t small{font-size:10px;font-weight:500;color:var(--slate)}
+.hm-t a{color:var(--gold-dark);font-weight:700}
+.hm-goals{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.hg{display:flex;gap:6px;align-items:flex-start;text-align:left;font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:6px 7px;cursor:pointer;min-width:0}
+.hg-i{flex:none;font-size:13px;line-height:1.2}
+.hg-b{flex:1;min-width:0}
+.hg-b b{display:flex;justify-content:space-between;font-size:11px;line-height:1.25}
+.hg-b em{font-style:normal;color:var(--gold-dark)}
+.hg-b small{display:block;font-size:9px;color:var(--slate);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-top:1px}
+.hg-bar{display:block;height:3px;background:var(--paper-2);border-radius:3px;margin-top:4px;overflow:hidden}
+.hg-bar i{display:block;height:100%;background:var(--gold)}
+.hg.ok{background:var(--green-bg);border-color:#B9D8C7}.hg.ok .hg-i{color:var(--green);font-weight:800}.hg.ok em{color:var(--green)}.hg.ok .hg-bar i{background:var(--green)}
+.hm-rv{display:flex;gap:5px}
+.hm-rv .rv{flex:1;padding:5px 4px;border-radius:8px}
+.hm-rv .rv b{font-size:14px}.hm-rv .rv span{font-size:9.5px}
+.hm-box{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:2px 9px}
+.hc{display:grid;grid-template-columns:20px 1fr auto;grid-template-rows:auto auto;align-items:center;gap:1px 7px;width:100%;font:inherit;color:var(--ink);background:none;border:0;border-bottom:1px solid var(--border);padding:5px 0;text-align:left;cursor:pointer}
+.hc:last-child{border-bottom:0}
+.hc .cdot{grid-row:1/3}
+.hc-n{font-size:11px;font-weight:700}
+.hc-v{font-size:10px;color:var(--slate);font-weight:600}
+.hc-bar{grid-column:2/4;display:block;height:4px;background:var(--paper-2);border-radius:4px;overflow:hidden}
+.hc-bar i{display:block;height:100%}
+.hm-sec{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.hm-sec button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--border);border-radius:8px;padding:5px 3px;cursor:pointer;text-align:center}
+.hm-sec b{display:block;font-size:12.5px}.hm-sec span{font-size:9px;color:var(--slate)}
+.hm-day{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:8px}
+.hd{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:6px 8px;min-width:0}
+.hd-l{font-size:9px;font-weight:800;letter-spacing:.3px;text-transform:uppercase;color:var(--gold-dark);display:flex;justify-content:space-between;align-items:center}
+.hd b{display:block;font-size:13px;margin-top:2px;line-height:1.25}
+.hd b.ln{font-size:11px;font-weight:700}
+.hd p{font-size:10px;color:var(--slate);margin:2px 0 0;line-height:1.35}
+.hd .hi{color:var(--gold-dark)}
+.card.plan{margin-top:8px;border-radius:8px}
+.plan summary{padding:7px 9px}
+.plan summary b{font-family:inherit;font-size:12px;font-weight:800}
+.plan summary small{font-size:10px}
+.install{padding:6px 9px;border-radius:8px;margin-top:6px}
+.install b{font-size:11.5px}
+
+/* ---------- READ (exact GS sizes) ---------- */
+#vRead .prog{border-radius:7px;padding:7px 9px;margin:0 0 6px;font-size:10px}
+#vRead .prog b{font-size:12px !important}
+#vRead .rsearch input{font-size:11.5px;padding:6px 9px 6px 28px;border-radius:7px;background-position:8px center;background-size:14px}
+#vRead .home-title{font-family:inherit;font-size:12px;font-weight:850;margin:9px 2px 5px}
+#vRead .home-title small{font-size:10px}
+#vRead .tlist{border-radius:7px}
+#vRead .tl-g{font-size:9.5px;padding:4px 9px 3px}
+#vRead .tl{padding:5px 9px;gap:7px}
+#vRead .tl-n{font-size:10px;width:17px}
+#vRead .tl-b b{font-size:11px;line-height:1.25}
+#vRead .tl-b small{font-size:9px}
+#vRead .tl-s{font-size:14px}
+#vRead .rtop{margin:4px 0}
+#vRead .back{border-radius:6px;padding:5px 8px;font-size:10px;font-weight:800}
+#vRead .crumb{font-size:10px}
+#vRead h2{font-family:inherit;font-weight:800;font-size:16px;margin:5px 0 1px}
+#vRead .sub{font-size:10px;margin:0 0 6px}
+#vRead .testbar{margin:0 0 6px;gap:4px}
+#vRead .tbtn{font-size:11px;padding:6px 9px;border-radius:7px}
+#vRead .tbtn small{font-size:10px}
+#vRead .tabs{border-radius:7px;gap:4px}
+#vRead .tab{padding:7px 4px;font-size:10px;border-radius:5px}
+#vRead .unit{border-radius:7px;margin:5px 0}
+#vRead .unit > summary h3,#vRead .unit h3{font-size:10px;padding:5px 8px;letter-spacing:.2px}
+#vRead .unit > summary::after{font-size:12px;right:8px}
+#vRead .body{padding:6px 9px;font-size:11.5px;line-height:1.48}
+#vRead .body p{margin:2px 0 5px}#vRead .body ul,#vRead .body ol{margin:3px 0 5px;padding-left:17px}#vRead .body li{margin:1px 0}
+#vRead table{font-size:10.5px;margin:4px 0}
+#vRead td,#vRead th{padding:4px 5px}
+#vRead .note,#vRead .bad{font-size:11px;padding:5px 7px;margin:4px 0;border-left-width:2px}
+#vRead .rule{gap:7px;padding:6px 0}
+#vRead .rn{width:18px;height:18px;font-size:9.5px}
+#vRead .rbx > b{font-size:11.5px;line-height:1.35}
+#vRead .rbx p{font-size:11px;margin:1px 0 3px}
+#vRead .egs{margin-top:3px}
+#vRead .egs li{font-size:11px;padding:3px 6px 3px 20px;margin:2px 0;border-radius:5px}
+#vRead .egs li::before{left:6px;top:3px}
+#vRead .hint2{font-size:10px}
+#vRead .rc{padding:6px 8px;margin:4px 0;border-radius:7px}
+#vRead .rc .rq,#vRead .rc .ra{font-size:11px}
+#vRead .rc .why{font-size:10.5px}
+#vRead .errs,#vRead .facts{font-size:11px;padding-left:18px}
+#vRead .errs li,#vRead .facts li{padding:4px 6px;margin:3px 0;border-radius:6px}
+#vRead .teach-head{font-size:10px;margin:6px 0 3px}
+#vRead .step{padding:6px 8px;gap:7px;border-radius:7px;margin:4px 0}
+#vRead .sn{width:18px;height:18px;font-size:9.5px}
+#vRead .sbx{font-size:11px}
+#vRead .sbx > b{font-size:11.5px}
+#vRead .ul{padding:5px 0}
+#vRead .ul .en{font-size:11.5px}
+#vRead .ul .hn{font-size:10px}
+#vRead .pbtn{font-size:11.5px;padding:8px 10px;border-radius:7px}
+#vRead .pbtn small{font-size:10px}
+#vRead .nav2 .btn-s{font-size:10.5px;padding:6px 8px}
+@media(max-width:520px){#vRead .body{font-size:11px}#vRead .tl-b b{font-size:10.5px}}
+
+/* ---------- SPEAK ---------- */
+#vSpeak .stabs{border-radius:7px;margin-bottom:6px}
+#vSpeak .stabs button{font-size:10.5px;padding:6px 8px;border-radius:5px}
+#vSpeak .hero,.hero{border-radius:8px;padding:8px 10px;margin-bottom:6px}
+.hero::after{display:none}
+.hero .hi1{font-family:inherit;font-size:12.5px;font-weight:800}
+#vSpeak .hero .hi2,.hero .hi2{font-size:10.5px;line-height:1.4}
+#vSpeak .row{padding:6px 9px;margin-bottom:5px;border-radius:7px;gap:8px}
+#vSpeak .row b{font-size:11.5px}
+#vSpeak .row small{font-size:9.5px}
+#vSpeak .row .badge{font-size:10px;padding:2px 7px}
+#vSpeak .ph{padding:6px 8px;border-radius:7px;margin-bottom:4px}
+#vSpeak .ph .en{font-size:12px}
+#vSpeak .ph .hn{font-size:10.5px}
+#vSpeak .streak b{font-size:14px}
+#vSpeak .fc{padding:10px;min-height:130px;border-radius:9px}
+#vSpeak .fc .front,#vSpeak .fc .ans .en{font-size:14.5px}
+#vSpeak .fbtns button{font-size:12px;padding:8px 5px}
+#vSpeak .sample{font-size:11.5px}
+#vSpeak .pr-w{font-size:14px}
+#vSpeak .ra-lv button{font-size:10.5px;padding:5px 3px;border-radius:6px}
+#vSpeak .ra-list button{padding:6px 9px;margin:4px 0;border-radius:7px}
+#vSpeak .ra-list b{font-size:11.5px}
+#vSpeak .ra-list small{font-size:9.5px}
+#vSpeak .ra-text{font-size:12.5px;line-height:1.6;border-radius:7px;padding:7px 9px}
+#vSpeak .ra-ctl button{font-size:10.5px;padding:6px 3px;border-radius:7px}
+#vSpeak .ra-res{font-size:11px}
+#vSpeak .section-title{font-family:inherit;font-weight:800;font-size:11.5px}
+#vSpeak .r-title{font-family:inherit;font-weight:800}
+
+/* ---------- VOCAB ---------- */
+#vVocab h1{font-size:15px;font-weight:800;margin:2px 0}
+#vVocab h2{font-size:13px;margin:10px 0 6px}
+#vVocab .tb{font-size:10.5px}
+#vVocab .cnt{font-size:10px}
+#vVocab .ov{font-size:10.5px}
+#vVocab .sm{font-size:11px}
+#vVocab .rl{font-size:10px}
+#vVocab .cp b{font-size:11.5px}
+#vVocab .it{min-height:34px;margin-bottom:5px;padding:3px 8px;border-radius:7px}
+#vVocab .it.w{font-size:12.5px}
+#vVocab .wd{font-size:13.5px}
+#vVocab .hn{font-size:12px}
+#vVocab .tile b{font-size:16px}
+
+/* ---------- SETTINGS ---------- */
+.set-card h3{font-size:12px}
+.t-row{font-size:11.5px;padding:5px 0}
+.t-row small{font-size:9.5px}
+/* settings + speak sub-screens */
+#vSettings .quiz-head,#vSpeak .quiz-head{gap:8px;margin-bottom:6px}
+#vSettings .back-btn,#vSpeak .back-btn{width:26px;height:26px;font-size:13px}
+#vSettings .r-title{font-family:inherit;font-weight:800;font-size:15px !important}
+#vSettings .progress-meta{font-size:10px}
+.set-nav{gap:4px;padding:2px 0 6px}
+.set-nav button{font-size:10.5px;padding:4px 8px;border-radius:14px}
+.srow{margin-bottom:7px}.srow > span{font-size:10.5px;margin-bottom:3px}
+.srow .seg{gap:4px}
+.srow .seg button{padding:5px 3px;font-size:11px;border-radius:6px}
+.cat-blk{border-radius:8px;padding:6px 8px;margin-top:5px}
+.cat-row{gap:7px}
+.cat-row .cdot{width:22px;height:22px;font-size:8.5px;border-radius:6px}
+.cat-name b{font-size:11.5px}.cat-name small{font-size:9.5px}
+.sw{width:34px;height:20px}.sw span::before{width:14px;height:14px}.sw input:checked + span::before{transform:translateX(14px)}
+.pick-btn{margin-top:5px;font-size:11px;padding:5px 8px}
+.btn-s{padding:6px 9px;border-radius:7px}
+.inp{font-size:12px;padding:5px 8px;border-radius:6px}
+#vSpeak .streak{gap:4px;margin-top:6px}
+#vSpeak .streak div{padding:4px 2px;border-radius:7px}
+#vSpeak .streak b{font-size:13px}
+#vSpeak .streak span{font-size:9px}
+#vSpeak .primary-btn{margin:0}
+#vSpeak .r-title{font-size:13.5px !important}
+#vSpeak .progress-meta{font-size:10px}
+#vSpeak .chipb{font-size:10.5px}
+#vSpeak .timer{font-size:26px}
+#vVocab .sc.cp{padding:5px 8px;margin-bottom:4px}
+#vVocab .nav{border-radius:7px;margin-bottom:6px}
+#vVocab .btn{padding:9px;margin:7px 0;font-size:12px}
+/* Read home: GS tile grid */
+#vRead .gsg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#vRead .gsg .tl-g{grid-column:1/-1;background:none;border:0;padding:5px 2px 0;font-size:9.5px}
+#vRead .gsg .tl-g:first-child{padding-top:0}
+#vRead .gt{background:var(--card);border:1px solid var(--border);border-radius:8px;padding:6px;display:flex;align-items:center;gap:6px;min-height:50px;text-align:left;font:inherit;color:var(--ink);width:100%;cursor:pointer}
+#vRead .gt.seen{background:var(--green-bg);border-color:#B9D8C7}
+#vRead .gnum{flex:none;font-size:10px;font-weight:900;border-radius:6px;padding:5px 6px;background:#edf2fc;color:#2459b5}
+#vRead .gt.seen .gnum{background:#d7efdf;color:var(--green)}
+#vRead .gb{flex:1;min-width:0}
+#vRead .gb b{display:block;font-size:10.5px;line-height:1.25;font-weight:700}
+#vRead .gb small{display:block;font-size:9px;color:var(--slate);margin-top:2px}
+#vRead .garr{margin-left:auto;color:#8290a4;font-size:16px;flex:none}
+#vRead .gt[hidden]{display:none}
+html[data-theme="dark"] #vRead .gnum{background:#22304d;color:#8FB2F0}
+html[data-theme="dark"] #vRead .gt.seen{border-color:rgba(77,186,133,.4)}
+html[data-theme="dark"] #vRead .gt.seen .gnum{background:#1d3a2c;color:#6fd19d}
+@media(min-width:521px){#vRead .gb b{font-size:11px}}
+
 </style>
 </head>
 <body>
@@ -1865,13 +2093,10 @@ function renderHome(){
   const hr = new Date().getHours(), greet = hr < 12 ? "Good morning" : hr < 17 ? "Good afternoon" : "Good evening";
   const st = A.streak(), dl = daysLeft(), wk = A.week(), wmax = Math.max(1, ...wk.map(x=>x.t));
   const dname = ["S","M","T","W","T","F","S"];
-  let h = `<div class="h-hero">
-    <div class="h-brand"><span>ANGREZI SAATHI · CGSSB ENGLISH</span><button class="icon-btn" onclick="APP.go('settings')" aria-label="Settings">&#9881;</button></div>
-    <div class="h-top"><div><p class="h-greet">${greet}!</p><div class="h-date">${new Date().toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"})}</div></div>${ring(overall, 74, "overall")}</div>
-    <div class="h-pills"><span class="hp">${st ? "🔥 "+st+"-day streak" : "🔥 Start your streak today"}</span>${dl === null ? `<button class="hp hp-btn" onclick="APP.openSettings('exam')">📅 Set exam date</button>` : dl >= 0 ? `<span class="hp gold">⏳ ${dl} days to exam</span>` : `<span class="hp">✓ Exam done</span>`}</div>
-    <div class="h-week">${wk.map((x,i)=>{ const dd = new Date(); dd.setDate(dd.getDate() - (6-i)); return `<div class="wd${i===6?" today":""}"><i style="height:${Math.max(8, Math.round(x.t/wmax*100))}%" class="${x.t?"on":""}"></i><span>${dname[dd.getDay()]}</span></div>`; }).join("")}</div>
-  </div>`;
-
+  const dstr = new Date().toLocaleDateString("en-IN",{weekday:"short",day:"numeric",month:"short"});
+  let h = `<header class="hm-hd"><div class="hm-l"><h1>${greet}!</h1><p>${dstr} · ${st ? "🔥 "+st+"-day streak" : "🔥 start your streak"} · ${dl === null ? `<a href="#" onclick="APP.openSettings('exam');return false">set exam date</a>` : dl >= 0 ? "⏳ "+dl+" days to exam" : "exam done"}</p></div>
+    <div class="hm-r">${ring(overall, 40, "")}<button class="mark" onclick="APP.go('settings')" aria-label="Settings">&#9881;</button></div></header>
+  <div class="hm-wk">${wk.map((x,i)=>{ const dd = new Date(); dd.setDate(dd.getDate() - (6-i)); return `<span class="${x.t?"on":""}${i===6?" td":""}" title="${x.t} actions">${dname[dd.getDay()]}</span>`; }).join("")}</div>`;
   if(!standalone()){
     if(deferred) h += `<div class="install"><div style="flex:1"><b>📲 Install the app</b><small>Home-screen icon, works offline</small></div><button class="btn-s" onclick="APP.install()">Install</button></div>`;
     else if(isIOS()) h += `<div class="install"><div style="flex:1"><b>📲 Install on iPhone</b><small>In Safari: Share ↑ → "Add to Home Screen"</small></div></div>`;
@@ -1886,34 +2111,32 @@ function renderHome(){
     {k:"speak", ic:"🎙️", l:"Speak", n:A.todayCount("s"), t:T.s, u:"lines", sub: due ? due+" lines ready" : "Classroom English", on: due ? "APP.go('speak',{keep:1});SP.startDaily()" : "APP.go('speak')"}
   ];
   const gdone = G.filter(g=>g.n >= g.t).length;
-  h += `<div class="h-sec"><div class="h-title">Today's target <small>${gdone}/4 done · <a href="#" onclick="APP.openSettings('targets');return false">change</a></small></div><div class="goals">` +
-    G.map(g=>{ const ok = g.n >= g.t; return `<button class="goal ${ok?"ok":""}" data-n="${esc(g.dn||"")}" onclick="${g.on}"><div class="g-top"><span class="g-ic">${ok?"✓":g.ic}</span><span class="g-l">${g.l}</span><span class="g-n">${Math.min(g.n,g.t)}/${g.t}</span></div><div class="g-bar"><i style="width:${pct(Math.min(g.n,g.t),g.t)}%"></i></div><div class="g-sub">${esc(g.sub)}</div></button>`; }).join("") + `</div></div>`;
+  h += `<div class="hm-t">Today's target <small>${gdone}/4 done · <a href="#" onclick="APP.openSettings('targets');return false">change</a></small></div><div class="hm-goals">` +
+    G.map(g=>{ const ok = g.n >= g.t; return `<button class="hg ${ok?"ok":""}" data-n="${esc(g.dn||"")}" onclick="${g.on}"><span class="hg-i">${ok?"✓":g.ic}</span><span class="hg-b"><b>${g.l} <em>${Math.min(g.n,g.t)}/${g.t}</em></b><small>${esc(g.sub)}</small><i class="hg-bar"><i style="width:${pct(Math.min(g.n,g.t),g.t)}%"></i></i></span></button>`; }).join("") + `</div>`;
 
   // Revision
   const rv = [];
   if(p.mis) rv.push(`<button class="rv" onclick="APP.go('practice');PR.openMistakes()"><b>${p.mis}</b><span>MCQ mistakes</span></button>`);
   if(v.rev) rv.push(`<button class="rv" onclick="APP.go('vocab',{vm:'review'})"><b>${v.rev}</b><span>Vocab mistakes</span></button>`);
   if(s.again) rv.push(`<button class="rv" onclick="APP.go('speak',{keep:1});SP.startDaily()"><b>${s.again}</b><span>Speak again</span></button>`);
-  if(rv.length) h += `<div class="h-sec"><div class="h-title">Revision <small>fix your mistakes here</small></div><div class="rvs">${rv.join("")}</div></div>`;
-
-  // Module tiles
-  if(H.tiles) h += `<div class="h-sec"><div class="h-title">Sections</div><div class="tiles4">
-    ${tile("read","Read",r.seen+"/"+r.tot+" topics",pct(r.seen,r.tot))}
-    ${tile("practice","Practice",p.att ? p.acc+"% accuracy" : p.tot+" Qs",pct(p.done,p.tot))}
-    ${tile("vocab","Vocab",v.done+"/"+v.tot+" words",pct(v.done,v.tot))}
-    ${tile("speak","Speak",s.learned+"/"+s.tot+" lines",pct(s.learned,s.tot))}</div></div>`;
+  if(rv.length) h += `<div class="hm-t">Revision <small>fix your mistakes</small></div><div class="hm-rv">${rv.join("")}</div>`;
 
   // Category progress
   const cs = CATS.filter(c=>!A.SET.hideCat[c.id]);
-  if(cs.length) h += `<div class="h-sec"><div class="h-title">Category progress <small>notes · test</small></div><div class="card" style="padding:4px 12px">` + cs.map(c=>{ const x = RD.catStats(c.id);
-    return `<button class="cprog" onclick="APP.openReadCat('${c.id}')"><span class="cdot" style="background:${c.color}">${c.ico}</span><span class="cp-b"><b>${esc(c.name)}</b><span class="cp-bars"><span><i style="width:${x.readPct}%;background:${c.color}"></i></span><span><i style="width:${x.testPct}%;background:var(--gold)"></i></span></span><small>${x.seen}/${x.tot} notes${x.hasTest ? " · "+x.testPct+"% test" : " · speaking practice"}</small></span><span class="go">›</span></button>`; }).join("") + `</div></div>`;
+  if(cs.length) h += `<div class="hm-t">Progress <small>notes read · test done</small></div><div class="hm-box">` + cs.map(c=>{ const x = RD.catStats(c.id);
+    return `<button class="hc" onclick="APP.openReadCat('${c.id}')"><span class="cdot sm" style="background:${c.color}">${c.ico}</span><span class="hc-n">${esc(c.name)}</span><span class="hc-v">${x.seen}/${x.tot}${x.hasTest ? " · "+x.testPct+"%" : ""}</span><i class="hc-bar"><i style="width:${x.readPct}%;background:${c.color}"></i></i></button>`; }).join("") + `</div>`;
+  if(H.tiles) h += `<div class="hm-t">Sections</div><div class="hm-sec">
+    <button onclick="APP.go('read')"><b>${r.seen}/${r.tot}</b><span>topics read</span></button>
+    <button onclick="APP.go('practice')"><b>${p.done}</b><span>MCQs done</span></button>
+    <button onclick="APP.go('vocab')"><b>${v.done}</b><span>words matched</span></button>
+    <button onclick="APP.go('speak')"><b>${s.learned}</b><span>lines learnt</span></button></div>`;
 
-  // Word & classroom line (swipe)
+  // Word & classroom line
   const cards = [];
   const w = H.wod && VM.wordOfDay();
-  if(w) cards.push(`<div class="sw-card"><div class="sw-lbl">Word of the day</div><div class="sw-w">${esc(w.w)} <button class="spk" data-say="${esc(w.w)}">🔊</button></div><div class="sw-m">${esc(w.m)}</div>${w.h ? `<div class="sw-h">${esc(w.h)}</div>` : ""}<div class="sw-x">${esc(w.sec)}</div></div>`);
-  if(H.line){ const ph = SP.phraseOfDay(); cards.push(`<div class="sw-card alt"><div class="sw-lbl">Classroom line of the day</div><div class="sw-m" style="font-size:15.5px;font-weight:600;color:var(--ink)">${esc(ph.en)}</div><div class="sw-h">${esc(ph.hi)}</div><div style="margin-top:8px"><button class="spk" data-say="${esc(ph.en)}">🔊 Listen</button></div><div class="sw-x">${esc(ph.cat)}</div></div>`); }
-  if(cards.length) h += `<div class="h-sec"><div class="swipe">${cards.join("")}</div></div>`;
+  if(w) cards.push(`<div class="hd"><div class="hd-l">Word of the day <button class="spk sm" data-say="${esc(w.w)}">🔊</button></div><b>${esc(w.w)}</b><p>${esc(w.m)}${w.h ? ` · <span class="hi">${esc(w.h)}</span>` : ""}</p></div>`);
+  if(H.line){ const ph = SP.phraseOfDay(); cards.push(`<div class="hd"><div class="hd-l">Classroom line <button class="spk sm" data-say="${esc(ph.en)}">🔊</button></div><b class="ln">${esc(ph.en)}</b><p class="hi">${esc(ph.hi)}</p></div>`); }
+  if(cards.length) h += `<div class="hm-day">${cards.join("")}</div>`;
 
   // 5-day plan (collapsible)
   if(H.plan){
@@ -1953,11 +2176,11 @@ const RD = (function(){
     const groups = cat === "all" ? cats : cats.filter(c=>c.id === cat);
     groups.forEach(c=>{
       const ts = V.filter(t=>t.cat === c.id); if(!ts.length) return;
-      h += `<div class="home-title"><span><span class="cdot sm" style="background:${c.color}">${c.ico}</span> ${esc(c.name)}</span> <small>${ts.filter(t=>S.seen[t.id]).length}/${ts.length} · <a href="#" onclick="APP.pickTopics('${c.id}');return false">✎ Choose</a></small></div><div class="tlist">`;
+      h += `<div class="home-title"><span><span class="cdot sm" style="background:${c.color}">${c.ico}</span> ${esc(c.name)}</span> <small>${ts.filter(t=>S.seen[t.id]).length}/${ts.length} · <a href="#" onclick="APP.pickTopics('${c.id}');return false">✎ Choose</a></small></div><div class="gsg">`;
       let lastG = null;
       ts.forEach((t,i)=>{
         if(t.grp && t.grp !== lastG){ lastG = t.grp; const gs = ts.filter(x=>x.grp === t.grp); h += `<div class="tl-g"><span>${esc(t.grp)}</span><small>${gs.filter(x=>S.seen[x.id]).length}/${gs.length}</small></div>`; }
-        h += `<button class="tl ${S.seen[t.id]?"seen":""}" data-q="${esc((t.title+" "+t.hi).toLowerCase())}" onclick="RD.open('${t.id}')"><span class="tl-n" style="color:${c.color}">${String(i+1).padStart(2,"0")}</span><span class="tl-b"><b>${esc(t.title)}${t.bonus ? ' <span class="bonus-tag">Bonus</span>' : ""}</b><small>${esc(t.time)}${t.practice.length ? " · "+PR.count(t.practice)+" Qs" : " · speaking"}</small></span><span class="tl-s">${S.seen[t.id] ? "✓" : "›"}</span></button>`;
+        h += `<button class="tl gt ${S.seen[t.id]?"seen":""}" data-q="${esc((t.title+" "+t.hi).toLowerCase())}" onclick="RD.open('${t.id}')"><span class="gnum">${String(i+1).padStart(2,"0")}</span><span class="gb"><b>${esc(t.title)}${t.bonus ? ' <span class="bonus-tag">Bonus</span>' : ""}</b><small>${S.seen[t.id] ? "✓ read · " : ""}${t.practice.length ? PR.count(t.practice)+" Qs" : "speaking"}</small></span><span class="garr">›</span></button>`;
       });
       h += `</div>`;
     });
@@ -2390,7 +2613,7 @@ const ST = (function(){
           <div class="cat-list" ${openCats["v"+g] ? "" : "hidden"}>${ss.map(x=>`<div class="t-row"><span>${esc(x.label)}<small>${x.t} words</small></span>${sw(!S.hideV[x.n], `${gOn?"":"disabled"} data-n="${esc(x.n)}" onchange="ST.vsec(this.dataset.n,this.checked)"`)}</div>`).join("")}</div></div>`; }).join("") + `</div>
 
     <div class="set-card" id="st_home"><h3>🏠 What to show on Home</h3>
-      ${[["tiles","Sections tiles (Read, Practice, Vocab, Speak)"],["wod","Word of the day"],["line","Classroom line card"],["plan","5-day exam plan"]].map(([k,l])=>`<div class="t-row"><span>${l}</span>${sw(S.home[k], `onchange="ST.home('${k}',this.checked)"`)}</div>`).join("")}</div>
+      ${[["tiles","Sections summary"],["wod","Word of the day"],["line","Classroom line of the day"],["plan","Study plan"]].map(([k,l])=>`<div class="t-row"><span>${l}</span>${sw(S.home[k], `onchange="ST.home('${k}',this.checked)"`)}</div>`).join("")}</div>
 
     <div class="set-card" id="st_theme"><h3>🌗 Appearance</h3>
       <div class="srow"><span>Theme</span>${seg("theme","",["auto","light","dark"],["Auto (system)","Light","Dark"])}</div></div>

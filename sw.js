@@ -1,5 +1,5 @@
 // Angrezi Saathi service worker — offline support
-const CACHE = "angrezi-saathi-v1-368c4ce2";
+const CACHE = "angrezi-saathi-v1-aac54dc9";
 const CORE = ["./", "./index.html", "./manifest.webmanifest"], ICONS = ["./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
 self.addEventListener("install", e=>{ e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE).then(()=>Promise.all(ICONS.map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting())); });
 self.addEventListener("activate", e=>{ e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k !== CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())); });
