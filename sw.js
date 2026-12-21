@@ -1,7 +1,7 @@
 // Angrezi Saathi service worker — offline support
-const CACHE = "angrezi-saathi-v1-ac7c3a23";
-const FILES = ["./", "./index.html", "./manifest.webmanifest", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/icon-maskable-512.png", "./icons/apple-touch-icon.png"];
-self.addEventListener("install", e=>{ e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting())); });
+const CACHE = "angrezi-saathi-v1-d2f04f0d";
+const CORE = ["./", "./index.html", "./manifest.webmanifest"], ICONS = ["./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png"];
+self.addEventListener("install", e=>{ e.waitUntil(caches.open(CACHE).then(c=>c.addAll(CORE).then(()=>Promise.all(ICONS.map(u=>c.add(u).catch(()=>{}))))).then(()=>self.skipWaiting())); });
 self.addEventListener("activate", e=>{ e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k !== CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())); });
 self.addEventListener("fetch", e=>{
   const req = e.request; if(req.method !== "GET" || new URL(req.url).origin !== location.origin) return;

@@ -17,7 +17,7 @@ One app for the CGSSB Vyakhyata English exam and for spoken English:
 | `index.html` | The whole app |
 | `manifest.webmanifest` | App name, icon and colours (needed for "Install") |
 | `sw.js` | Service worker — makes the app work offline |
-| `icons/` | App icons (keep this folder name exactly) |
+| `icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `apple-touch-icon.png` | App icons (needed for Install) |
 | `.nojekyll` | Tells GitHub to serve the files as they are (optional) |
 | `README.md` | This guide |
 
@@ -27,9 +27,8 @@ One app for the CGSSB Vyakhyata English exam and for spoken English:
 2. Click **+** (top right) → **New repository**.
 3. Repository name: for example `angrezi-saathi`. Choose **Public** (GitHub Pages is free only for public repositories). Click **Create repository**.
 4. On the new repository page, click **uploading an existing file** (or **Add file → Upload files**).
-5. Unzip the package on your computer. Open the folder and **drag all its contents** — `index.html`, `manifest.webmanifest`, `sw.js`, `README.md` and the **`icons` folder** — into the upload box.
-   - Drag the files themselves, not the outer folder, so that `index.html` sits at the top level of the repository.
-   - On a phone (a computer is easier): upload the four main files with "choose your files"; then **Add file → Create new file**, type `icons/readme.txt` as the name, write any word and commit (this creates the `icons` folder); open the `icons` folder and use **Add file → Upload files** to upload the four images.
+5. Unzip the package. Select **all the files** — `index.html`, `manifest.webmanifest`, `sw.js`, `README.md` and the **four icon images** (`.png`) — and drag them into the upload box. There are no folders to upload.
+   - On a phone: tap **choose your files** and select all the files at once.
 6. Scroll down and click **Commit changes**.
 
 ## 3. Get your app link (GitHub Pages)
@@ -72,7 +71,7 @@ Your progress is not affected by updates.
 |---|---|
 | Link shows **404** | Wait 2–3 minutes. Check that `index.html` is at the top level of the repository (not inside another folder) and that Pages uses branch **main**, folder **/ (root)**. |
 | No **Install** option | Open the link in Chrome (Android) or Safari (iPhone). The link must start with `https://`. Use the browser menu if the button doesn't appear. |
-| Icon missing after install | Check that the four images are inside a folder named exactly `icons`. |
+| "This app can't be installed" or no icon | Make sure all four `.png` icon files are uploaded next to `index.html`. Open `…/icon-192.png` on your app link — it should show the icon. Then reload the app and try again. |
 | Old version still showing | Open the app with internet, close it completely, open again. |
 | 🔊 voice not working | Phone Settings → Text-to-speech → install an English voice (Google). Change the accent in app Settings → Voice. |
 | 🎤 speech check not working | Needs internet and microphone permission; works best in Chrome. |
