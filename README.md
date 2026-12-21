@@ -2,10 +2,10 @@
 
 One app for the CGSSB Vyakhyata English exam and for spoken English:
 
-- **Read + Test** — 55 topics in 3 categories (Grammar · Vocabulary & Language · Literature & Teaching). Each topic has step-by-step rules with correct/incorrect examples, solved exam questions, common errors, quick facts, recall cards and "Use it" sentences, plus a linked MCQ test.
-- **Practice** — 2,279 MCQs with topic rounds, mixed sets, 100-question mock, exam mode (timer, −¼ marking), mistake bank and topic-wise reset.
-- **Vocab Match** — 1,066 words in 33 sections, matching game with spaced revision.
-- **Speak** — Hindi → English daily practice, Classroom English, speaking phrases, pronunciation practice and 1-minute speaking topics with recording.
+- **Read + Test** — 62 topics in 4 categories (Grammar · Vocabulary & Language · Speaking & Fluency · Literature & Teaching), arranged in standard teaching order with sub-groups (e.g. Grammar: Parts of Speech → Verbs & Tenses → Sentences → Advanced Usage & Errors) and a topic search. Each topic has five tabs: **Learn** (rules with ✓/✗ examples, notes, solved questions), **Teach** (a ready 30-minute lesson plan with classroom lines), **Errors**, **Facts** and **Recall**, plus a linked MCQ test or speaking practice.
+- **Practice** — 2,184 MCQs with topic rounds, mixed sets, 100-question mock, exam mode (timer, −¼ marking), mistake bank and topic-wise reset.
+- **Vocab Match** — 1,292 words in 41 sections (A · Important, B · Less important, C · Speaking & Fluency), matching game with spaced revision.
+- **Speak** — Hindi → English daily practice, **Read aloud** (12 graded passages: sentence-by-sentence shadowing, 🎤 speech check, timed reading with words-per-minute and recording), speaking phrases, pronunciation, Classroom English and 1-minute speaking topics.
 - **Settings** — exam date countdown, daily targets, show/hide categories and individual topics, section-wise reset, light/dark theme, voice, backup and restore.
 
 ---
@@ -56,8 +56,9 @@ Click the install icon at the right end of the address bar.
 ## 5. Update the app later
 
 1. In the repository, click **Add file → Upload files**.
-2. Upload the new `index.html` and `sw.js` (they replace the old ones) → **Commit changes**.
-3. Open the app once with internet. Close it and open it again — the new version loads.
+2. Upload all the new files (`index.html`, `sw.js`, `manifest.webmanifest` and the four `.png` icons). They replace the old ones → **Commit changes**.
+3. Wait 1–2 minutes, open the app once with internet, close it and open it again — the new version loads.
+4. A new home-screen icon only shows after you remove the app from the phone and install it again — first save a backup from Settings → Backup, then restore it after reinstalling if your progress is missing.
 Your progress is not affected by updates.
 
 ## 6. Your progress and backups
